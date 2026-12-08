@@ -31,12 +31,12 @@
 		<dc:title id="title">The Mystery of the Barranca</dc:title>
 		<meta property="file-as" refines="#title">Mystery of the Barranca, The</meta>
 		<dc:subject id="subject-1">Detective and mystery stories</dc:subject>
-		<dc:subject id="subject-2">Mexico--Fiction</dc:subject>
-		<dc:subject id="subject-3">Gold mines and mining--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85037260</meta>
+		<dc:subject id="subject-2">Mexico--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2007100302</meta>
+		<dc:subject id="subject-3">Gold mines and mining--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008105329</meta>
 		<meta property="schema:genre">Fiction</meta>
